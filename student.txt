@@ -1,0 +1,6 @@
+Student Management System
+
+Student Name : Anusha 
+USN: 4GW25CS012
+Department : CSE
+
